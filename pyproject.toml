@@ -1,0 +1,60 @@
+# ==========================================================
+# nova-gui 企业级打包配置（V2.0：CDD 零依赖内核）
+# 法源：docs/生成式UI-企业级旗舰版落地实施方案.md §6
+# ==========================================================
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nova-gui"
+description = "PySide6 desktop shell with a deterministic, zero-dependency CDD constraint kernel."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "eagleye-china", email = "zdt168@sina.cn" }]
+# 版本唯一真相源 = nova_gui.__about__.__version__；静态 version 必须缺席（坑位 99）。
+dynamic = ["version"]
+dependencies = []
+
+# 基础包不含 Qt / LLM：无 GUI 的 CI 只装 nova-gui 即可跑全套门禁。
+[project.optional-dependencies]
+gui = ["PySide6>=6.12.0"]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.dynamic]
+version = { attr = "nova_gui.__about__.__version__" }
+
+[project.urls]
+Homepage = "https://github.com/eagleye-china/nova-gui"
+Repository = "https://github.com/eagleye-china/nova-gui"
+Issues = "https://github.com/eagleye-china/nova-gui/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"nova_gui" = [
+    "ui/*.qml",
+    "qml/*.qml",
+    "resources/*"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# 无 GUI CI 不要求 editable 安装；pytest 直接从 src 解析包。
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "C4", "SIM"]
+# N802/N815：Qt Signal/Property 的 QML 命名必须是 camelCase。
+ignore = ["N802", "N815", "E501"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+ignore_missing_imports = true

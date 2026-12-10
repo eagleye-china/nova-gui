@@ -1,0 +1,21 @@
+{
+  "context": "any",
+  "dims": {
+    "data": "failed",
+    "locale": "zh-CN",
+    "permission": "edit",
+    "theme": "light",
+    "viewport": "md"
+  },
+  "instance_id": "I-ACCESS-NEG",
+  "values": {
+    "access.audit_trail": "A-access-1",
+    "access.mfa_bound": true,
+    "access.risk_score": null,
+    "help.available": true,
+    "locale": "zh-CN",
+    "session.active": "open",
+    "user.role": "edit",
+    "viewport.width": 1024
+  }
+}

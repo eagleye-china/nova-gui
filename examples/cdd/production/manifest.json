@@ -1,0 +1,52 @@
+{
+  "description": "生产级 CDD 逐表验收样本集；不是客户生产数据。",
+  "schema": "nova-gui/examples/cdd/production/<domain>_table.json",
+  "tables": [
+    {
+      "domain": "order",
+      "id": "order-prod",
+      "instance": "order_instance.json",
+      "negative_instance": "order_negative.json",
+      "negative_subject": "order.total",
+      "table": "order_table.json",
+      "threshold": "0.85"
+    },
+    {
+      "domain": "inventory",
+      "id": "inventory-prod",
+      "instance": "inventory_instance.json",
+      "negative_instance": "inventory_negative.json",
+      "negative_subject": "stock.available",
+      "table": "inventory_table.json",
+      "threshold": "0.85"
+    },
+    {
+      "domain": "approval",
+      "id": "approval-prod",
+      "instance": "approval_instance.json",
+      "negative_instance": "approval_negative.json",
+      "negative_subject": "expense.amount",
+      "table": "approval_table.json",
+      "threshold": "0.85"
+    },
+    {
+      "domain": "ticket",
+      "id": "ticket-prod",
+      "instance": "ticket_instance.json",
+      "negative_instance": "ticket_negative.json",
+      "negative_subject": "ticket.sla_remaining",
+      "table": "ticket_table.json",
+      "threshold": "0.85"
+    },
+    {
+      "domain": "access",
+      "id": "access-prod",
+      "instance": "access_instance.json",
+      "negative_instance": "access_negative.json",
+      "negative_subject": "access.risk_score",
+      "table": "access_table.json",
+      "threshold": "0.85"
+    }
+  ],
+  "version": "1.0.0"
+}

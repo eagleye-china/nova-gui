@@ -1,0 +1,17 @@
+{
+  "instance_id": "I-0001",
+  "values": {
+    "order.status": "paid",
+    "help.available": true,
+    "user.role": "edit",
+    "order.total": 150000,
+    "viewport.width": 1024,
+    "locale": "zh-CN"
+  },
+  "context": "any",
+  "dims": {
+    "data": "normal",
+    "viewport": "md",
+    "permission": "edit"
+  }
+}

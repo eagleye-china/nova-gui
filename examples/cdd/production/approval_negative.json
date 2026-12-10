@@ -1,0 +1,21 @@
+{
+  "context": "any",
+  "dims": {
+    "data": "failed",
+    "locale": "zh-CN",
+    "permission": "edit",
+    "theme": "light",
+    "viewport": "md"
+  },
+  "instance_id": "I-APPROVAL-NEG",
+  "values": {
+    "expense.amount": null,
+    "expense.audit_trail": "A-approval-1",
+    "expense.priority": "normal",
+    "help.available": true,
+    "locale": "zh-CN",
+    "session.active": "open",
+    "user.role": "edit",
+    "viewport.width": 1024
+  }
+}

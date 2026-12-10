@@ -1,0 +1,21 @@
+{
+  "context": "any",
+  "dims": {
+    "data": "normal",
+    "locale": "zh-CN",
+    "permission": "edit",
+    "theme": "light",
+    "viewport": "md"
+  },
+  "instance_id": "I-TICKET-001",
+  "values": {
+    "help.available": true,
+    "locale": "zh-CN",
+    "session.active": "open",
+    "ticket.assignee": "u-7",
+    "ticket.audit_trail": "A-ticket-1",
+    "ticket.sla_remaining": 1800,
+    "user.role": "edit",
+    "viewport.width": 1024
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "context": "any",
+  "dims": {
+    "data": "normal",
+    "locale": "zh-CN",
+    "permission": "edit",
+    "theme": "light",
+    "viewport": "md"
+  },
+  "instance_id": "I-ORDER-001",
+  "values": {
+    "help.available": true,
+    "locale": "zh-CN",
+    "order.audit_trail": "A-order-1",
+    "order.channel": "web",
+    "order.total": 150000,
+    "session.active": "open",
+    "user.role": "edit",
+    "viewport.width": 1024
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "context": "any",
+  "dims": {
+    "data": "normal",
+    "locale": "zh-CN",
+    "permission": "edit",
+    "theme": "light",
+    "viewport": "md"
+  },
+  "instance_id": "I-INVENTORY-001",
+  "values": {
+    "help.available": true,
+    "locale": "zh-CN",
+    "session.active": "open",
+    "stock.audit_trail": "A-inventory-1",
+    "stock.available": 42,
+    "stock.turnover": 3,
+    "user.role": "edit",
+    "viewport.width": 1024
+  }
+}
